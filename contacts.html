@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Контакты | Мой сайт</title>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="about.html">О нас</a>
+        <a href="services.html">Услуги</a>
+        <a href="portfolio.html">Портфолио</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="faq.html">FAQ</a>
+        <a href="team.html">Команда</a>
+    </nav>
+    
+    <h1>Наши контакты</h1>
+    
+    <div class="contact-container">
+        <div class="contact-card">
+            <h2>📞 Телефоны</h2>
+            <p>Москва: +7 (495) 123-45-67</p>
+            <p>СПб: +7 (812) 987-65-43</p>
+            <p>Бесплатный: 8-800-555-35-35</p>
+        </div>
+        
+        <div class="contact-card">
+            <h2>✉️ Email</h2>
+            <p>Для заказов: <strong>order@mysite.ru</strong></p>
+            <p>Техподдержка: <strong>support@mysite.ru</strong></p>
+            <p>Сотрудничество: <strong>partners@mysite.ru</strong></p>
+        </div>
+        
+        <div class="contact-card">
+            <h2>📍 Адрес</h2>
+            <p>г. Москва, ул. Тверская, д. 10</p>
+            <p>БЦ "Тверской", 5 этаж, офис 505</p>
+            <p>Пн-Пт: 9:00 - 18:00</p>
+        </div>
+    </div>
+    
+    <div class="map">
+        <h2>Мы на карте</h2>
+        <div class="map-placeholder">
+            <p>📍 Здесь будет карта</p>
+        </div>
+    </div>
+    
+    <style>
+    .contact-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        margin: 25px 0;
+    }
+    .contact-card {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+    .contact-card h2 {
+        color: #2c3e50;
+        border-bottom: 1px solid #eee;
+        padding-bottom: 10px;
+    }
+    .map-placeholder {
+        background: #ddd;
+        height: 200px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 10px;
+        margin-top: 15px;
+    }
+    </style>
+</body>
+</html>
