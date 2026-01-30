@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Наша команда | Мой сайт</title>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="about.html">О нас</a>
+        <a href="services.html">Услуги</a>
+        <a href="portfolio.html">Портфолио</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="faq.html">FAQ</a>
+        <a href="team.html">Команда</a>
+    </nav>
+    
+    <h1>Наша команда</h1>
+    <p class="team-subtitle">Профессионалы, которые помогут реализовать ваши идеи</p>
+    
+    <div class="team-grid">
+        <div class="team-member">
+            <div class="member-photo">👨‍💻</div>
+            <h3>Алексей Петров</h3>
+            <p class="member-role">Full-stack разработчик</p>
+            <p class="member-desc">10+ лет опыта. Специалист по React и Node.js. Любит сложные задачи.</p>
+            <div class="member-skills">
+                <span class="skill">JavaScript</span>
+                <span class="skill">React</span>
+                <span class="skill">Node.js</span>
+                <span class="skill">MongoDB</span>
+            </div>
+            <div class="member-contact">
+                <a href="mailto:alex@mysite.ru">📧</a>
+                <a href="https://github.com">🐙</a>
+                <a href="https://linkedin.com">💼</a>
+            </div>
+        </div>
+        
+        <div class="team-member">
+            <div class="member-photo">👩‍🎨</div>
+            <h3>Мария Сидорова</h3>
+            <p class="member-role">UI/UX дизайнер</p>
+            <p class="member-desc">Создает удобные и красивые интерфейсы. Работала с крупными брендами.</p>
+            <div class="member-skills">
+                <span class="skill">Figma</span>
+                <span class="skill">Photoshop</span>
+                <span class="skill">Illustrator</span>
+                <span class="skill">Прототипы</span>
+            </div>
+            <div class="member-contact">
+                <a href="mailto:maria@mysite.ru">📧</a>
+                <a href="https://dribbble.com">🏀</a>
+                <a href="https://behance.net">🅱️</a>
+            </div>
+        </div>
+        
+        <div class="team-member">
+            <div class="member-photo">👨‍💼</div>
+            <h3>Дмитрий Иванов</h3>
+            <p class="member-role">Менеджер проектов</p>
+            <p class="member-desc">Координирует работу команды и общается с клиентами. Всегда на связи.</p>
+            <div class="member-skills">
+                <span class="skill">Agile</span>
+                <span class="skill">Scrum</span>
+                <span class="skill">Jira</span>
+                <span class="skill">Коммуникация</span>
+            </div>
+            <div class="member-contact">
+                <a href="mailto:dmitry@mysite.ru">📧</a>
+                <a href="https://telegram.org">✈️</a>
+                <a href="https://whatsapp.com">📱</a>
+            </div>
+        </div>
+        
+        <div class="team-member">
+            <div class="member-photo">👩‍🔧</div>
+            <h3>Елена Кузнецова</h3>
+            <p class="member-role">Тестировщик</p>
+            <p class="member-desc">Находит баги до того, как их увидят пользователи. Перфекционист.</p>
+            <div class="member-skills">
+                <span class="skill">QA</span>
+                <span class="skill">Selenium</span>
+                <span class="skill">Jest</span>
+                <span class="skill">Автотесты</span>
+            </div>
+            <div class="member-contact">
+                <a href="mailto:elena@mysite.ru">📧</a>
+                <a href="https://stackoverflow.com">🔍</a>
+                <a href="https://twitter.com">🐦</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="team-values">
+        <h2>Наши ценности</h2>
+        <div class="values-grid">
+            <div class="value">
+                <div class="value-icon">🎯</div>
+                <h3>Фокус на результате</h3>
+                <p>Мы не просто пишем код, а решаем бизнес-задачи клиента</p>
+            </div>
+            <div class="value">
+                <div class="value-icon">🤝</div>
+                <h3>Честность и прозрачность</h3>
+                <p>Все этапы работы открыты для клиента. Никаких скрытых платежей</p>
+            </div>
+            <div class="value">
+                <div class="value-icon">🚀</div>
+                <h3>Постоянное развитие</h3>
+                <p>Изучаем новые технологии и подходы каждый день</p>
+            </div>
+            <div class="value">
+                <div class="value-icon">❤️</div>
+                <h3>Любовь к делу</h3>
+                <p>Мы действительно любим то, что делаем</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="join-team">
+        <h2>Хотите к нам в команду?</h2>
+        <p>Мы всегда рады талантливым людям. Отправьте своё резюме!</p>
+        <a href="contacts.html" class="cta-button">Связаться с HR</a>
+    </div>
+    
+    <style>
+    .team-subtitle {
+        text-align: center;
+        color: #666;
+        font-size: 18px;
+        margin-bottom: 40px;
+    }
+    .team-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        margin: 40px 0;
+    }
+    .team-member {
+        background: white;
+        padding: 25px;
+        border-radius: 15px;
+        text-align: center;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        transition: transform 0.3s;
+    }
+    .team-member:hover {
+        transform: translateY(-10px);
+    }
+    .member-photo {
+        width: 100px;
+        height: 100px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        border-radius: 50%;
+        margin: 0 auto 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 48px;
+        color: white;
+    }
+    .team-member h3 {
+        color: #2c3e50;
+        margin: 10px 0 5px;
+    }
+    .member-role {
+        color: #3498db;
+        font-weight: bold;
+        margin-bottom: 15px;
+    }
+    .member-desc {
+        color: #666;
+        font-size: 14px;
+        line-height: 1.5;
+        margin-bottom: 20px;
+    }
+    .member-skills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+    .skill {
+        background: #f1f1f1;
+        padding: 5px 12px;
+        border-radius: 15px;
+        font-size: 12px;
+        color: #555;
+    }
+    .member-contact {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 20px;
+    }
+    .member-contact a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        background: #f8f9fa;
+        border-radius: 50%;
+        text-decoration: none;
+        font-size: 18px;
+        color: #555;
+        transition: all 0.3s;
+    }
+    .member-contact a:hover {
+        background: #3498db;
+        color: white;
+        transform: scale(1.1);
+    }
+    .team-values {
+        background: white;
+        padding: 40px;
+        border-radius: 15px;
+        margin: 50px 0;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    .values-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 30px;
+        margin-top: 30px;
+    }
+    .value {
+        text-align: center;
+        padding: 20px;
+    }
+    .value-icon {
+        font-size: 48px;
+        margin-bottom: 15px;
+    }
+    .value h3 {
+        color: #2c3e50;
+        margin: 10px 0;
+    }
+    .value p {
+        color: #666;
+        font-size: 14px;
+        line-height: 1.5;
+    }
+    .join-team {
+        text-align: center;
+        padding: 40px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        border-radius: 15px;
+        color: white;
+    }
+    .join-team h2 {
+        color: white;
+        margin-bottom: 10px;
+    }
+    .join-team p {
+        opacity: 0.9;
+        margin-bottom: 25px;
+    }
+    .cta-button {
+        display: inline-block;
+        background: white;
+        color: #667eea;
+        padding: 15px 30px;
+        border-radius: 30px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: all 0.3s;
+    }
+    .cta-button:hover {
+        transform: scale(1.05);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+    </style>
+</body>
+</html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Частые вопросы | Мой сайт</title>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="about.html">О нас</a>
+        <a href="services.html">Услуги</a>
+        <a href="portfolio.html">Портфолио</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="faq.html">FAQ</a>
+        <a href="team.html">Команда</a>
+        
+    </nav>
+    
+    <h1>Часто задаваемые вопросы</h1>
+    
+    <div class="search-box">
+        <input type="text" id="faqSearch" placeholder="🔍 Поиск по вопросам...">
+    </div>
+    
+    <div class="faq-container">
+        <div class="faq-item">
+            <div class="faq-question">
+                <h3>Сколько времени занимает разработка сайта?</h3>
+                <span class="toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Сроки зависят от сложности проекта:</p>
+                <ul>
+                    <li>Лендинг: 3-7 дней</li>
+                    <li>Корпоративный сайт: 2-4 недели</li>
+                    <li>Интернет-магазин: 3-6 недель</li>
+                    <li>Веб-приложение: от 1 месяца</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">
+                <h3>Какие технологии вы используете?</h3>
+                <span class="toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Мы используем современный стек технологий:</p>
+                <ul>
+                    <li><strong>Frontend:</strong> HTML5, CSS3, JavaScript (React, Vue.js)</li>
+                    <li><strong>Backend:</strong> Node.js, Python (Django), PHP (Laravel)</li>
+                    <li><strong>Базы данных:</strong> PostgreSQL, MySQL, MongoDB</li>
+                    <li><strong>Дизайн:</strong> Figma, Adobe Creative Cloud</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">
+                <h3>Вы предоставляете поддержку после запуска?</h3>
+                <span class="toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Да, мы предлагаем несколько вариантов поддержки:</p>
+                <ul>
+                    <li><strong>Базовая:</strong> 1 месяц бесплатной поддержки</li>
+                    <li><strong>Стандарт:</strong> Техподдержка 6 месяцев</li>
+                    <li><strong>Премиум:</strong> Полное сопровождение + обновления</li>
+                </ul>
+                <p>Все детали обсуждаются индивидуально.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">
+                <h3>Можно ли сделать сайт под ключ?</h3>
+                <span class="toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Конечно! Мы предлагаем услугу "Сайт под ключ", которая включает:</p>
+                <ol>
+                    <li>Анализ ниши и конкурентов</li>
+                    <li>Разработку дизайн-концепции</li>
+                    <li>Программирование и наполнение контентом</li>
+                    <li>Тестирование на всех устройствах</li>
+                    <li>Запуск и настройку хостинга</li>
+                    <li>Обучение администрированию</li>
+                    <li>Техническую поддержку</li>
+                </ol>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">
+                <h3>Какие способы оплаты вы принимаете?</h3>
+                <span class="toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Мы работаем по гибкой системе оплаты:</p>
+                <ul>
+                    <li>Безналичный расчет для юридических лиц</li>
+                    <li>Перевод на карту (Сбербанк, Тинькофф)</li>
+                    <li>Электронные деньги (ЮMoney, WebMoney)</li>
+                    <li>Криптовалюта (по согласованию)</li>
+                </ul>
+                <p>Обычно оплата делится на 2-3 части: аванс 30%, промежуточная 40%, итоговая 30%.</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="ask-question">
+        <h2>Не нашли ответ?</h2>
+        <p>Задайте свой вопрос, и мы ответим в течение 24 часов</p>
+        <form id="questionForm">
+            <input type="text" placeholder="Ваше имя" required>
+            <input type="email" placeholder="Email для ответа" required>
+            <textarea placeholder="Ваш вопрос..." rows="4" required></textarea>
+            <button type="submit">Отправить вопрос</button>
+        </form>
+    </div>
+    
+    <style>
+    .search-box {
+        margin: 25px 0;
+        text-align: center;
+    }
+    #faqSearch {
+        width: 80%;
+        max-width: 500px;
+        padding: 12px 20px;
+        border: 2px solid #ddd;
+        border-radius: 25px;
+        font-size: 16px;
+        outline: none;
+        transition: border 0.3s;
+    }
+    #faqSearch:focus {
+        border-color: #3498db;
+    }
+    .faq-container {
+        max-width: 800px;
+        margin: 0 auto;
+    }
+    .faq-item {
+        background: white;
+        border-radius: 10px;
+        margin-bottom: 15px;
+        overflow: hidden;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+    .faq-question {
+        padding: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        cursor: pointer;
+        background: #f8f9fa;
+    }
+    .faq-question h3 {
+        margin: 0;
+        color: #2c3e50;
+    }
+    .toggle {
+        font-size: 24px;
+        font-weight: bold;
+        color: #3498db;
+        transition: transform 0.3s;
+    }
+    .faq-answer {
+        padding: 0 20px;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s, padding 0.3s;
+    }
+    .faq-item.active .faq-answer {
+        padding: 20px;
+        max-height: 1000px;
+    }
+    .faq-item.active .toggle {
+        transform: rotate(45deg);
+    }
+    .ask-question {
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        margin-top: 40px;
+        text-align: center;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    .ask-question h2 {
+        color: #2c3e50;
+        margin-bottom: 10px;
+    }
+    .ask-question form {
+        max-width: 500px;
+        margin: 25px auto 0;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+    .ask-question input,
+    .ask-question textarea {
+        padding: 12px;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        font-size: 16px;
+        font-family: inherit;
+    }
+    .ask-question button {
+        background: #3498db;
+        color: white;
+        border: none;
+        padding: 12px;
+        border-radius: 5px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+    .ask-question button:hover {
+        background: #2980b9;
+    }
+    </style>
+    
+    <script>
+    // Аккордеон для FAQ
+    document.querySelectorAll('.faq-question').forEach(question => {
+        question.addEventListener('click', function() {
+            const item = this.parentElement;
+            item.classList.toggle('active');
+            
+            const toggle = this.querySelector('.toggle');
+            toggle.textContent = item.classList.contains('active') ? '−' : '+';
+        });
+    });
+    
+    // Поиск по FAQ
+    document.getElementById('faqSearch').addEventListener('input', function(e) {
+        const searchTerm = e.target.value.toLowerCase();
+        
+        document.querySelectorAll('.faq-item').forEach(item => {
+            const question = item.querySelector('.faq-question h3').textContent.toLowerCase();
+            const answer = item.querySelector('.faq-answer').textContent.toLowerCase();
+            
+            if (question.includes(searchTerm) || answer.includes(searchTerm)) {
+                item.style.display = 'block';
+            } else {
+                item.style.display = 'none';
+            }
+        });
+    });
+    
+    // Форма вопроса
+    document.getElementById('questionForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('Спасибо за ваш вопрос! Мы ответим вам в течение 24 часов.');
+        this.reset();
+    });
+    </script>
+</body>
+</html>
